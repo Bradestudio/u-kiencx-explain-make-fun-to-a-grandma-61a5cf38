@@ -49,7 +49,7 @@ Entry fee: $0 (free)
 ## Verification
 
 - Run 1 (MAKEFUN_OUTPUT_DIR=/tmp/mf-grandma1, `python3 -P -s main.py`):
-  entry.txt sha256 tercatat di run note
+  entry.txt sha256 47c1c8fb787ce1e4863ff8474383f156a7410ca2b98c4fed79ef3f61dd8abf73
 - Run 2 (clean dir, MAKEFUN_OUTPUT_DIR=/tmp/mf-grandma2,
   `python3 -P -s main.py`): same sha256 — byte-identical.
 - Gate check on entry.txt: 242 chars, 244 bytes (em dash = 3 byte UTF-8),
